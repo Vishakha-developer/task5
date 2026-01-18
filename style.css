@@ -1,0 +1,105 @@
+*
+{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.backimg
+{
+    background-image: url(./snowy-mountains-sunset_23-2152014208.avif);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    width: 35%;
+    margin-left: 40%;
+    margin-top: 100px;
+    background-size: cover;
+    position: fixed;
+}
+
+
+.text
+{
+    border: 1px solid black;
+    height: 300px;
+    width: 450px;
+    margin-left: 300px;
+    position: absolute;
+    margin-top: 180px;
+    background-color: white;
+    border: none;
+}
+
+.head
+{
+    height: 10px;
+    width: 400px;
+    margin-left: 12px;
+    color: rgb(22, 153, 22);
+}
+
+.text1
+{
+    height: 100px;
+    width: 400px;
+    margin-top: 70px;
+    margin-left: 12px;
+}
+
+.btn
+{
+    margin-top: 60px;
+    margin-left: 12px;
+    height: 40px;
+    width: 120px;
+    background: rgb(22, 153, 22);
+    border: none;
+}
+
+
+
+/* media query */
+/* mobile device */
+@media (max-width:600px)
+{
+    .backimg
+    {
+         height: 80vh;
+         width: 80%;
+         right: 10px;
+         position: fixed;
+         bottom: 30px;
+    }
+
+    .text
+    {
+        width: 80%;
+        right: 60px;
+        height: 70vh;
+        bottom: 68px;
+        border: none;
+    }
+
+    .head
+    {
+        width: 200px;
+        height: 50px;
+    }
+
+    .text1
+    {
+        width: 250px;
+    }
+
+    .btn
+    {
+        margin-top: 190px;
+    }
+}
+
+@media (min-width:601) and (max-width:900)
+{
+
+}
